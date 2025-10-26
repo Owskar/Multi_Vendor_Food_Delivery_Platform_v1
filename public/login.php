@@ -16,7 +16,7 @@ $error = "";
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email    = trim($_POST['email']);
     $password = trim($_POST['password']);
-    $role     = trim($_POST['role']);
+    $role     = 'admin'; //trim($_POST['role']);
 
     $user = $auth->login($email, $password);
 
@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         } else {
             // Set session variables
             $_SESSION['user_id'] = $user['user_id'];
-            $_SESSION['role']    = $user['role'];
+            $_SESSION['role']    ='admin';
             $_SESSION['name']    = $user['name'];
 
             // Redirect based on role
@@ -125,7 +125,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <form id="loginForm" method="POST" action="">
         <!-- Role -->
-        <div class="mb-3 input-group">
+        <!-- <div class="mb-3 input-group">
             <span class="input-group-text"><i class="fas fa-user-tag"></i></span>
             <select name="role" class="form-select" required>
                 <option value="" disabled selected>Select role</option>
@@ -133,7 +133,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <option value="customer">Customer</option>
                 <option value="restaurant_owner">Restaurant Owner</option>
             </select>
-        </div>
+        </div> -->
 
         <!-- Email -->
         <div class="mb-3 input-group">
