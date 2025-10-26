@@ -1,0 +1,77 @@
+# -------------------------------
+# Composer dependencies
+# -------------------------------
+/vendor/
+/composer.lock
+
+# -------------------------------
+# Environment & config files
+# -------------------------------
+.env
+.env.local
+.env.*.local
+/config/keys.php      # If you store Razorpay or other API keys here
+
+# -------------------------------
+# Logs, cache, and temporary files
+# -------------------------------
+/logs/
+/cache/
+/tmp/
+/sessions/
+/storage/
+
+# -------------------------------
+# PHPUnit
+# -------------------------------
+/phpunit.xml
+/phpunit.xml.dist
+/tests/_output/
+/coverage/
+
+# -------------------------------
+# IDE files
+# -------------------------------
+.idea/
+/.vscode/
+/*.iml
+
+# -------------------------------
+# OS generated files
+# -------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# -------------------------------
+# Backup files
+# -------------------------------
+*.bak
+*.old
+*.orig
+
+# -------------------------------
+# Node.js (if used)
+# -------------------------------
+/node_modules/
+/npm-debug.log
+/yarn-error.log
+
+# -------------------------------
+# Razorpay and sensitive keys
+# -------------------------------
+/config/razorpay.php   # Keep your Razorpay keys out of Git
+*.key
+*.pem
+
+# -------------------------------
+# Miscellaneous
+# -------------------------------
+*.log
+*.cache
+
+/mycsv/
+/mytest/

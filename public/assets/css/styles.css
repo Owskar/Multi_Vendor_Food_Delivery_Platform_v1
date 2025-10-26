@@ -1,0 +1,45 @@
+body {
+font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+
+.card {
+border-radius: 12px;
+box-shadow: 0 6px 18px rgba(13, 71, 161, 0.08);
+}
+
+
+.bg-primary {
+background-color: #0d47a1 !important; /* deep blue */
+}
+
+
+.btn-primary {
+background-color: #0d47a1;
+border: none;
+}
+
+
+.btn-primary:hover {
+background-color: #073b7a;
+}
+
+
+.table img {
+border-radius: 8px;
+}
+
+
+.form-label {
+font-weight: 600;
+}
+
+
+.small-muted {
+color: #6c757d;
+}
+
+
+@media (max-width: 576px) {
+.card { padding: 1rem; }
+}

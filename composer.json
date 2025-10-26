@@ -1,0 +1,13 @@
+{
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "razorpay/razorpay": "^2.9"
+    },
+    
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+}
+
+}
