@@ -75,3 +75,5 @@ Desktop.ini
 
 /mycsv/
 /mytest/
+# Local mail credentials
+/app/config/mail.php

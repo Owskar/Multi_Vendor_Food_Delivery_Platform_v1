@@ -228,12 +228,12 @@ if ($user && !empty($user['email'])) {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
-        $mail->Username = 'ltest9420@gmail.com'; // Replace
-        $mail->Password = 'menezzlajzmcbcdq';   // Replace with app password
+        $mail->Username = MAIL_USERNAME;
+        $mail->Password = MAIL_PASSWORD;
         $mail->SMTPSecure = 'tls';
         $mail->Port = 587;
 
-        $mail->setFrom('ltest9420@gmail.com', 'Food Delivery');
+        $mail->setFrom(MAIL_USERNAME, 'Food Delivery');
         $mail->addAddress($user['email'], $user['name']);
         $mail->isHTML(true);
         $mail->Subject = "Order Placed Successfully!";

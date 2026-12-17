@@ -32,4 +32,12 @@ define('DB_HOST',$host);
 define('DB_USER',$user);
 define('DB_PASS',$pass);
 define('DB_NAME',$db);
+
+// Mail settings for password reset and order emails.
+// Set MAIL_USERNAME / MAIL_PASSWORD as environment variables, or copy
+// app/config/mail.example.php to app/config/mail.php (ignored by git).
+$mailConfigFile = __DIR__ . '/mail.php';
+$mailConfig = file_exists($mailConfigFile) ? require $mailConfigFile : [];
+define('MAIL_USERNAME', getenv('MAIL_USERNAME') ?: ($mailConfig['username'] ?? ''));
+define('MAIL_PASSWORD', getenv('MAIL_PASSWORD') ?: ($mailConfig['password'] ?? ''));
 ?>

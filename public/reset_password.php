@@ -78,12 +78,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $mail->isSMTP();
                 $mail->Host = 'smtp.gmail.com';
                 $mail->SMTPAuth = true;
-                $mail->Username = 'ltest9420@gmail.com'; // your sender email
-                $mail->Password = 'menezzlajzmcbcdq';   // app password 
+                $mail->Username = MAIL_USERNAME;
+                $mail->Password = MAIL_PASSWORD;
                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
                 $mail->Port = 587;
 
-                $mail->setFrom('ltest9420@gmail.com', 'Food Delivery Support');
+                $mail->setFrom(MAIL_USERNAME, 'Food Delivery Support');
                 $mail->addAddress($email);
 
                 $mail->isHTML(true);
