@@ -166,27 +166,30 @@ A comprehensive web-based platform that enables customers to order food from mul
 
 ## ⚙ Configuration
 
-Edit `config/config.php` with your database credentials:
+**Database:** edit the connection settings at the top of `app/config/config.php`:
+
 ```php
-<?php
-// Database configuration
-define('DB_HOST', 'localhost');
-define('DB_USER', 'your_username');
-define('DB_PASS', 'your_password');
-define('DB_NAME', 'food_delivery');
-
-// Email configuration (PHPMailer)
-define('SMTP_HOST', 'smtp.gmail.com');
-define('SMTP_PORT', 587);
-define('SMTP_USER', 'your_email@gmail.com');
-define('SMTP_PASS', 'your_app_password');
-define('SMTP_FROM', 'noreply@fooddelivery.com');
-
-// Application settings
-define('BASE_URL', 'http://localhost/food-delivery-system/public/');
-define('APP_NAME', 'Food Delivery System');
-?>
+$host = "localhost";
+$user = "root";
+$pass = "";               // your MySQL password
+$db   = "food_delivery";
+$base_url = "http://localhost/Food_Delivery/";
 ```
+
+**Email (password reset and order confirmations):** copy the example file and add a Gmail address with an [app password](https://myaccount.google.com/apppasswords):
+
+```bash
+cp app/config/mail.example.php app/config/mail.php
+```
+
+```php
+return [
+    'username' => 'your-address@gmail.com',
+    'password' => 'your-16-character-app-password',
+];
+```
+
+`app/config/mail.php` is ignored by git. You can also set `MAIL_USERNAME` and `MAIL_PASSWORD` as environment variables instead.
 
 ---
 
